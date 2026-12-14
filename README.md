@@ -15,7 +15,7 @@ The client is one file with no dependencies beyond the `curl` extension. Copy `Y
 
 ## Before you start
 
-1. Sign in to [YouMonit](https://www.youmonit.com) (the free plan is enough to try the API with website monitors).
+1. Sign in to [YouMonit](https://www.youmonit.com).
 2. In the app open **Integrations & API** and create an API key. It starts with `ymk_live_` and is shown once.
 3. Give the key only the scopes you need:
 
